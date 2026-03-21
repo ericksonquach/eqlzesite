@@ -3,32 +3,37 @@ body {
 }
 
 h1, h2, h3 {
-  font-family: "Lobster", cursive;
+  font-family: "Open Sans", sans-serif;
 }
 
 h2 {
-  color: #3046C5;
+  color: black;
 }
 
 header h2 {
-  color: #CEC8FF;
+  color: white;
 }
 
 .site-footer {
-  background-image: linear-gradient(#CEC8FF, white);
+  background-image: linear-gradient(black, white);
   padding: 20px 0;
 }
 
 .jumbotron {
   margin: 0;
   padding: 30px;
-  background-image: linear-gradient(to right, #5637dd, #3046C5, #60106b);
+  background-image: linear-gradient(white, black);
   color: white;
 }
 
 .row-content {
   padding: 50px 0;
-  border-bottom: 1px ridge;
+  border-top: 1px ridge;
+  min-height: 200px;
+}
+
+.carousel-content {
+  padding: 50px 0;
   min-height: 200px;
 }
 
@@ -38,11 +43,11 @@ a, a:hover {
 }
 
 .navbar {
-  background-color: #901CAD;
+  background-color: black;
 }
 
 .carousel {
-  border: solid #5637dd;
+  border: solid black;
 }
 
 .carousel-caption {

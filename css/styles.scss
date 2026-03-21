@@ -7,7 +7,7 @@ $color-black-transparent: rgba(0, 0, 0, 0.5);
 $color-teal: #17A2B8;
 
 $body-font: "Open Sans", sans-serif;
-$header-font: "Lobster", cursive;
+$header-font: "Open Sans", sans-serif;
 
 body {
     font-family: $body-font;
@@ -18,30 +18,35 @@ h1, h2, h3 {
 }
 
 h2 {
-    color: $color-primary;
+    color: black;
 }
 
 header {
     h2 {
-        color: $color-pale;
+        color: white;
     }
 }
 
 .site-footer {
-    background-image: linear-gradient($color-pale, white);
+    background-image: linear-gradient(black, white);
     padding: 20px 0;
 }
 
 .jumbotron {
     margin: 0;
     padding: 30px;
-    background-image: linear-gradient(to right, $color-secondary, $color-primary, $color-dark);
+    background-image: linear-gradient(white, black);
     color: white;
 }
 
 .row-content {
     padding: 50px 0;
-    border-bottom: 1px ridge;
+    border-top: 1px ridge;
+    min-height: 200px;
+}
+
+.carousel-content {
+    padding: 50px 0;
     min-height: 200px;
 }
 
@@ -51,16 +56,17 @@ a, a:hover {
 }
 
 .navbar {
-    background-color: $color-mid;
+    background-color: black;
 }
 
 .carousel {
-    border: solid $color-secondary;
+    border: solid black;
 }
 
 .carousel-caption {
     background-color: $color-black-transparent;
 }
+
 
 #carouselButton {
     position: absolute;
@@ -82,3 +88,4 @@ a, a:hover {
         color: white;
     }
 }
+
